@@ -1,0 +1,1802 @@
+[
+  {
+    "time": "00:07:17",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 35,
+        "avg_speed": 43,
+        "waiting_time": 51
+      },
+      "Lane_2": {
+        "vehicle_count": 47,
+        "avg_speed": 65,
+        "waiting_time": 27
+      },
+      "Lane_3": {
+        "vehicle_count": 32,
+        "avg_speed": 39,
+        "waiting_time": 71
+      },
+      "Lane_4": {
+        "vehicle_count": 4,
+        "avg_speed": 39,
+        "waiting_time": 13
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:07:21",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 37,
+        "avg_speed": 51,
+        "waiting_time": 67
+      },
+      "Lane_2": {
+        "vehicle_count": 45,
+        "avg_speed": 48,
+        "waiting_time": 80
+      },
+      "Lane_3": {
+        "vehicle_count": 31,
+        "avg_speed": 32,
+        "waiting_time": 41
+      },
+      "Lane_4": {
+        "vehicle_count": 6,
+        "avg_speed": 57,
+        "waiting_time": 49
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:07:25",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 33,
+        "avg_speed": 52,
+        "waiting_time": 16
+      },
+      "Lane_2": {
+        "vehicle_count": 48,
+        "avg_speed": 37,
+        "waiting_time": 71
+      },
+      "Lane_3": {
+        "vehicle_count": 28,
+        "avg_speed": 42,
+        "waiting_time": 40
+      },
+      "Lane_4": {
+        "vehicle_count": 8,
+        "avg_speed": 70,
+        "waiting_time": 72
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:07:28",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 32,
+        "avg_speed": 61,
+        "waiting_time": 47
+      },
+      "Lane_2": {
+        "vehicle_count": 48,
+        "avg_speed": 48,
+        "waiting_time": 36
+      },
+      "Lane_3": {
+        "vehicle_count": 27,
+        "avg_speed": 38,
+        "waiting_time": 69
+      },
+      "Lane_4": {
+        "vehicle_count": 8,
+        "avg_speed": 42,
+        "waiting_time": 67
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:07:30",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 34,
+        "avg_speed": 35,
+        "waiting_time": 29
+      },
+      "Lane_2": {
+        "vehicle_count": 45,
+        "avg_speed": 35,
+        "waiting_time": 13
+      },
+      "Lane_3": {
+        "vehicle_count": 29,
+        "avg_speed": 31,
+        "waiting_time": 22
+      },
+      "Lane_4": {
+        "vehicle_count": 7,
+        "avg_speed": 52,
+        "waiting_time": 75
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:07:32",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 32,
+        "avg_speed": 36,
+        "waiting_time": 54
+      },
+      "Lane_2": {
+        "vehicle_count": 48,
+        "avg_speed": 38,
+        "waiting_time": 65
+      },
+      "Lane_3": {
+        "vehicle_count": 32,
+        "avg_speed": 40,
+        "waiting_time": 20
+      },
+      "Lane_4": {
+        "vehicle_count": 6,
+        "avg_speed": 66,
+        "waiting_time": 22
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:07:35",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 34,
+        "avg_speed": 61,
+        "waiting_time": 27
+      },
+      "Lane_2": {
+        "vehicle_count": 51,
+        "avg_speed": 59,
+        "waiting_time": 54
+      },
+      "Lane_3": {
+        "vehicle_count": 30,
+        "avg_speed": 31,
+        "waiting_time": 49
+      },
+      "Lane_4": {
+        "vehicle_count": 2,
+        "avg_speed": 50,
+        "waiting_time": 76
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:07:38",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 34,
+        "avg_speed": 41,
+        "waiting_time": 67
+      },
+      "Lane_2": {
+        "vehicle_count": 51,
+        "avg_speed": 59,
+        "waiting_time": 10
+      },
+      "Lane_3": {
+        "vehicle_count": 30,
+        "avg_speed": 33,
+        "waiting_time": 74
+      },
+      "Lane_4": {
+        "vehicle_count": 7,
+        "avg_speed": 46,
+        "waiting_time": 67
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:07:41",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 38,
+        "avg_speed": 35,
+        "waiting_time": 31
+      },
+      "Lane_2": {
+        "vehicle_count": 49,
+        "avg_speed": 32,
+        "waiting_time": 20
+      },
+      "Lane_3": {
+        "vehicle_count": 27,
+        "avg_speed": 68,
+        "waiting_time": 68
+      },
+      "Lane_4": {
+        "vehicle_count": 4,
+        "avg_speed": 31,
+        "waiting_time": 13
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:07:44",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 35,
+        "avg_speed": 45,
+        "waiting_time": 59
+      },
+      "Lane_2": {
+        "vehicle_count": 50,
+        "avg_speed": 36,
+        "waiting_time": 76
+      },
+      "Lane_3": {
+        "vehicle_count": 30,
+        "avg_speed": 49,
+        "waiting_time": 30
+      },
+      "Lane_4": {
+        "vehicle_count": 5,
+        "avg_speed": 47,
+        "waiting_time": 13
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:07:48",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 32,
+        "avg_speed": 46,
+        "waiting_time": 35
+      },
+      "Lane_2": {
+        "vehicle_count": 48,
+        "avg_speed": 53,
+        "waiting_time": 36
+      },
+      "Lane_3": {
+        "vehicle_count": 31,
+        "avg_speed": 58,
+        "waiting_time": 50
+      },
+      "Lane_4": {
+        "vehicle_count": 8,
+        "avg_speed": 44,
+        "waiting_time": 74
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:07:51",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 34,
+        "avg_speed": 46,
+        "waiting_time": 78
+      },
+      "Lane_2": {
+        "vehicle_count": 45,
+        "avg_speed": 43,
+        "waiting_time": 76
+      },
+      "Lane_3": {
+        "vehicle_count": 31,
+        "avg_speed": 32,
+        "waiting_time": 20
+      },
+      "Lane_4": {
+        "vehicle_count": 2,
+        "avg_speed": 67,
+        "waiting_time": 66
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:07:54",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 34,
+        "avg_speed": 38,
+        "waiting_time": 28
+      },
+      "Lane_2": {
+        "vehicle_count": 47,
+        "avg_speed": 35,
+        "waiting_time": 24
+      },
+      "Lane_3": {
+        "vehicle_count": 28,
+        "avg_speed": 67,
+        "waiting_time": 62
+      },
+      "Lane_4": {
+        "vehicle_count": 3,
+        "avg_speed": 32,
+        "waiting_time": 60
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:07:57",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 34,
+        "avg_speed": 60,
+        "waiting_time": 59
+      },
+      "Lane_2": {
+        "vehicle_count": 46,
+        "avg_speed": 57,
+        "waiting_time": 77
+      },
+      "Lane_3": {
+        "vehicle_count": 29,
+        "avg_speed": 61,
+        "waiting_time": 50
+      },
+      "Lane_4": {
+        "vehicle_count": 3,
+        "avg_speed": 53,
+        "waiting_time": 50
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:08:00",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 36,
+        "avg_speed": 59,
+        "waiting_time": 79
+      },
+      "Lane_2": {
+        "vehicle_count": 45,
+        "avg_speed": 38,
+        "waiting_time": 38
+      },
+      "Lane_3": {
+        "vehicle_count": 32,
+        "avg_speed": 62,
+        "waiting_time": 46
+      },
+      "Lane_4": {
+        "vehicle_count": 6,
+        "avg_speed": 38,
+        "waiting_time": 66
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:08:28",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 33,
+        "avg_speed": 64,
+        "waiting_time": 50
+      },
+      "Lane_2": {
+        "vehicle_count": 46,
+        "avg_speed": 67,
+        "waiting_time": 17
+      },
+      "Lane_3": {
+        "vehicle_count": 27,
+        "avg_speed": 62,
+        "waiting_time": 40
+      },
+      "Lane_4": {
+        "vehicle_count": 2,
+        "avg_speed": 39,
+        "waiting_time": 62
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:09:28",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 38,
+        "avg_speed": 54,
+        "waiting_time": 22
+      },
+      "Lane_2": {
+        "vehicle_count": 51,
+        "avg_speed": 33,
+        "waiting_time": 48
+      },
+      "Lane_3": {
+        "vehicle_count": 28,
+        "avg_speed": 63,
+        "waiting_time": 58
+      },
+      "Lane_4": {
+        "vehicle_count": 4,
+        "avg_speed": 61,
+        "waiting_time": 11
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:10:17",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 15,
+        "avg_speed": 55,
+        "waiting_time": 77
+      },
+      "Lane_2": {
+        "vehicle_count": 22,
+        "avg_speed": 63,
+        "waiting_time": 23
+      },
+      "Lane_3": {
+        "vehicle_count": 13,
+        "avg_speed": 41,
+        "waiting_time": 23
+      },
+      "Lane_4": {
+        "vehicle_count": 5,
+        "avg_speed": 54,
+        "waiting_time": 42
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:10:18",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 15,
+        "avg_speed": 53,
+        "waiting_time": 58
+      },
+      "Lane_2": {
+        "vehicle_count": 22,
+        "avg_speed": 63,
+        "waiting_time": 49
+      },
+      "Lane_3": {
+        "vehicle_count": 13,
+        "avg_speed": 54,
+        "waiting_time": 27
+      },
+      "Lane_4": {
+        "vehicle_count": 4,
+        "avg_speed": 35,
+        "waiting_time": 42
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:10:19",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 18,
+        "avg_speed": 57,
+        "waiting_time": 61
+      },
+      "Lane_2": {
+        "vehicle_count": 23,
+        "avg_speed": 60,
+        "waiting_time": 78
+      },
+      "Lane_3": {
+        "vehicle_count": 14,
+        "avg_speed": 54,
+        "waiting_time": 75
+      },
+      "Lane_4": {
+        "vehicle_count": 4,
+        "avg_speed": 45,
+        "waiting_time": 55
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:10:20",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 17,
+        "avg_speed": 63,
+        "waiting_time": 45
+      },
+      "Lane_2": {
+        "vehicle_count": 23,
+        "avg_speed": 52,
+        "waiting_time": 23
+      },
+      "Lane_3": {
+        "vehicle_count": 14,
+        "avg_speed": 53,
+        "waiting_time": 33
+      },
+      "Lane_4": {
+        "vehicle_count": 4,
+        "avg_speed": 36,
+        "waiting_time": 25
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:10:22",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 16,
+        "avg_speed": 60,
+        "waiting_time": 80
+      },
+      "Lane_2": {
+        "vehicle_count": 24,
+        "avg_speed": 44,
+        "waiting_time": 72
+      },
+      "Lane_3": {
+        "vehicle_count": 15,
+        "avg_speed": 47,
+        "waiting_time": 20
+      },
+      "Lane_4": {
+        "vehicle_count": 5,
+        "avg_speed": 43,
+        "waiting_time": 29
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:10:26",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 15,
+        "avg_speed": 47,
+        "waiting_time": 20
+      },
+      "Lane_2": {
+        "vehicle_count": 21,
+        "avg_speed": 52,
+        "waiting_time": 51
+      },
+      "Lane_3": {
+        "vehicle_count": 15,
+        "avg_speed": 64,
+        "waiting_time": 66
+      },
+      "Lane_4": {
+        "vehicle_count": 5,
+        "avg_speed": 52,
+        "waiting_time": 80
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:10:29",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 16,
+        "avg_speed": 44,
+        "waiting_time": 34
+      },
+      "Lane_2": {
+        "vehicle_count": 24,
+        "avg_speed": 46,
+        "waiting_time": 73
+      },
+      "Lane_3": {
+        "vehicle_count": 15,
+        "avg_speed": 59,
+        "waiting_time": 79
+      },
+      "Lane_4": {
+        "vehicle_count": 4,
+        "avg_speed": 53,
+        "waiting_time": 79
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:10:33",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 18,
+        "avg_speed": 43,
+        "waiting_time": 23
+      },
+      "Lane_2": {
+        "vehicle_count": 22,
+        "avg_speed": 62,
+        "waiting_time": 24
+      },
+      "Lane_3": {
+        "vehicle_count": 14,
+        "avg_speed": 64,
+        "waiting_time": 39
+      },
+      "Lane_4": {
+        "vehicle_count": 5,
+        "avg_speed": 37,
+        "waiting_time": 28
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:10:36",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 16,
+        "avg_speed": 65,
+        "waiting_time": 30
+      },
+      "Lane_2": {
+        "vehicle_count": 23,
+        "avg_speed": 37,
+        "waiting_time": 25
+      },
+      "Lane_3": {
+        "vehicle_count": 13,
+        "avg_speed": 53,
+        "waiting_time": 79
+      },
+      "Lane_4": {
+        "vehicle_count": 5,
+        "avg_speed": 52,
+        "waiting_time": 41
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:10:39",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 15,
+        "avg_speed": 56,
+        "waiting_time": 63
+      },
+      "Lane_2": {
+        "vehicle_count": 23,
+        "avg_speed": 53,
+        "waiting_time": 61
+      },
+      "Lane_3": {
+        "vehicle_count": 15,
+        "avg_speed": 38,
+        "waiting_time": 29
+      },
+      "Lane_4": {
+        "vehicle_count": 5,
+        "avg_speed": 56,
+        "waiting_time": 77
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:10:43",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 18,
+        "avg_speed": 48,
+        "waiting_time": 25
+      },
+      "Lane_2": {
+        "vehicle_count": 25,
+        "avg_speed": 60,
+        "waiting_time": 43
+      },
+      "Lane_3": {
+        "vehicle_count": 13,
+        "avg_speed": 42,
+        "waiting_time": 46
+      },
+      "Lane_4": {
+        "vehicle_count": 4,
+        "avg_speed": 37,
+        "waiting_time": 44
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:10:47",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 17,
+        "avg_speed": 38,
+        "waiting_time": 38
+      },
+      "Lane_2": {
+        "vehicle_count": 23,
+        "avg_speed": 64,
+        "waiting_time": 67
+      },
+      "Lane_3": {
+        "vehicle_count": 12,
+        "avg_speed": 44,
+        "waiting_time": 63
+      },
+      "Lane_4": {
+        "vehicle_count": 5,
+        "avg_speed": 59,
+        "waiting_time": 47
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:10:50",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 16,
+        "avg_speed": 46,
+        "waiting_time": 73
+      },
+      "Lane_2": {
+        "vehicle_count": 25,
+        "avg_speed": 40,
+        "waiting_time": 49
+      },
+      "Lane_3": {
+        "vehicle_count": 14,
+        "avg_speed": 45,
+        "waiting_time": 65
+      },
+      "Lane_4": {
+        "vehicle_count": 4,
+        "avg_speed": 48,
+        "waiting_time": 57
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:10:53",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 15,
+        "avg_speed": 45,
+        "waiting_time": 80
+      },
+      "Lane_2": {
+        "vehicle_count": 24,
+        "avg_speed": 47,
+        "waiting_time": 33
+      },
+      "Lane_3": {
+        "vehicle_count": 13,
+        "avg_speed": 47,
+        "waiting_time": 26
+      },
+      "Lane_4": {
+        "vehicle_count": 5,
+        "avg_speed": 52,
+        "waiting_time": 40
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:10:57",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 15,
+        "avg_speed": 52,
+        "waiting_time": 25
+      },
+      "Lane_2": {
+        "vehicle_count": 22,
+        "avg_speed": 50,
+        "waiting_time": 79
+      },
+      "Lane_3": {
+        "vehicle_count": 13,
+        "avg_speed": 62,
+        "waiting_time": 48
+      },
+      "Lane_4": {
+        "vehicle_count": 4,
+        "avg_speed": 58,
+        "waiting_time": 20
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:11:00",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 16,
+        "avg_speed": 52,
+        "waiting_time": 61
+      },
+      "Lane_2": {
+        "vehicle_count": 24,
+        "avg_speed": 65,
+        "waiting_time": 68
+      },
+      "Lane_3": {
+        "vehicle_count": 12,
+        "avg_speed": 50,
+        "waiting_time": 55
+      },
+      "Lane_4": {
+        "vehicle_count": 5,
+        "avg_speed": 45,
+        "waiting_time": 60
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:11:03",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 16,
+        "avg_speed": 59,
+        "waiting_time": 78
+      },
+      "Lane_2": {
+        "vehicle_count": 25,
+        "avg_speed": 46,
+        "waiting_time": 78
+      },
+      "Lane_3": {
+        "vehicle_count": 14,
+        "avg_speed": 61,
+        "waiting_time": 43
+      },
+      "Lane_4": {
+        "vehicle_count": 5,
+        "avg_speed": 56,
+        "waiting_time": 64
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:11:06",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 17,
+        "avg_speed": 65,
+        "waiting_time": 27
+      },
+      "Lane_2": {
+        "vehicle_count": 25,
+        "avg_speed": 39,
+        "waiting_time": 49
+      },
+      "Lane_3": {
+        "vehicle_count": 14,
+        "avg_speed": 49,
+        "waiting_time": 28
+      },
+      "Lane_4": {
+        "vehicle_count": 4,
+        "avg_speed": 65,
+        "waiting_time": 69
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:11:10",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 18,
+        "avg_speed": 58,
+        "waiting_time": 67
+      },
+      "Lane_2": {
+        "vehicle_count": 23,
+        "avg_speed": 65,
+        "waiting_time": 25
+      },
+      "Lane_3": {
+        "vehicle_count": 13,
+        "avg_speed": 38,
+        "waiting_time": 30
+      },
+      "Lane_4": {
+        "vehicle_count": 4,
+        "avg_speed": 56,
+        "waiting_time": 24
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:11:13",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 17,
+        "avg_speed": 61,
+        "waiting_time": 63
+      },
+      "Lane_2": {
+        "vehicle_count": 23,
+        "avg_speed": 62,
+        "waiting_time": 78
+      },
+      "Lane_3": {
+        "vehicle_count": 12,
+        "avg_speed": 41,
+        "waiting_time": 34
+      },
+      "Lane_4": {
+        "vehicle_count": 5,
+        "avg_speed": 42,
+        "waiting_time": 58
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:11:16",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 16,
+        "avg_speed": 43,
+        "waiting_time": 61
+      },
+      "Lane_2": {
+        "vehicle_count": 24,
+        "avg_speed": 54,
+        "waiting_time": 24
+      },
+      "Lane_3": {
+        "vehicle_count": 13,
+        "avg_speed": 50,
+        "waiting_time": 56
+      },
+      "Lane_4": {
+        "vehicle_count": 5,
+        "avg_speed": 52,
+        "waiting_time": 34
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:11:19",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 15,
+        "avg_speed": 42,
+        "waiting_time": 43
+      },
+      "Lane_2": {
+        "vehicle_count": 23,
+        "avg_speed": 62,
+        "waiting_time": 21
+      },
+      "Lane_3": {
+        "vehicle_count": 13,
+        "avg_speed": 49,
+        "waiting_time": 74
+      },
+      "Lane_4": {
+        "vehicle_count": 4,
+        "avg_speed": 38,
+        "waiting_time": 34
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:11:22",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 18,
+        "avg_speed": 51,
+        "waiting_time": 47
+      },
+      "Lane_2": {
+        "vehicle_count": 22,
+        "avg_speed": 57,
+        "waiting_time": 49
+      },
+      "Lane_3": {
+        "vehicle_count": 13,
+        "avg_speed": 38,
+        "waiting_time": 21
+      },
+      "Lane_4": {
+        "vehicle_count": 5,
+        "avg_speed": 59,
+        "waiting_time": 35
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:11:26",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 17,
+        "avg_speed": 61,
+        "waiting_time": 41
+      },
+      "Lane_2": {
+        "vehicle_count": 24,
+        "avg_speed": 62,
+        "waiting_time": 27
+      },
+      "Lane_3": {
+        "vehicle_count": 13,
+        "avg_speed": 65,
+        "waiting_time": 22
+      },
+      "Lane_4": {
+        "vehicle_count": 4,
+        "avg_speed": 44,
+        "waiting_time": 39
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:11:30",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 16,
+        "avg_speed": 35,
+        "waiting_time": 29
+      },
+      "Lane_2": {
+        "vehicle_count": 25,
+        "avg_speed": 49,
+        "waiting_time": 31
+      },
+      "Lane_3": {
+        "vehicle_count": 13,
+        "avg_speed": 65,
+        "waiting_time": 70
+      },
+      "Lane_4": {
+        "vehicle_count": 5,
+        "avg_speed": 53,
+        "waiting_time": 27
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:11:33",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 15,
+        "avg_speed": 54,
+        "waiting_time": 23
+      },
+      "Lane_2": {
+        "vehicle_count": 23,
+        "avg_speed": 52,
+        "waiting_time": 25
+      },
+      "Lane_3": {
+        "vehicle_count": 13,
+        "avg_speed": 36,
+        "waiting_time": 28
+      },
+      "Lane_4": {
+        "vehicle_count": 5,
+        "avg_speed": 59,
+        "waiting_time": 78
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:11:36",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 15,
+        "avg_speed": 54,
+        "waiting_time": 75
+      },
+      "Lane_2": {
+        "vehicle_count": 21,
+        "avg_speed": 61,
+        "waiting_time": 46
+      },
+      "Lane_3": {
+        "vehicle_count": 13,
+        "avg_speed": 61,
+        "waiting_time": 73
+      },
+      "Lane_4": {
+        "vehicle_count": 4,
+        "avg_speed": 60,
+        "waiting_time": 25
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:11:39",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 16,
+        "avg_speed": 43,
+        "waiting_time": 80
+      },
+      "Lane_2": {
+        "vehicle_count": 25,
+        "avg_speed": 49,
+        "waiting_time": 60
+      },
+      "Lane_3": {
+        "vehicle_count": 14,
+        "avg_speed": 44,
+        "waiting_time": 44
+      },
+      "Lane_4": {
+        "vehicle_count": 5,
+        "avg_speed": 46,
+        "waiting_time": 57
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:11:42",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 15,
+        "avg_speed": 55,
+        "waiting_time": 31
+      },
+      "Lane_2": {
+        "vehicle_count": 26,
+        "avg_speed": 48,
+        "waiting_time": 60
+      },
+      "Lane_3": {
+        "vehicle_count": 13,
+        "avg_speed": 45,
+        "waiting_time": 30
+      },
+      "Lane_4": {
+        "vehicle_count": 4,
+        "avg_speed": 54,
+        "waiting_time": 53
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:11:46",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 17,
+        "avg_speed": 59,
+        "waiting_time": 69
+      },
+      "Lane_2": {
+        "vehicle_count": 23,
+        "avg_speed": 40,
+        "waiting_time": 56
+      },
+      "Lane_3": {
+        "vehicle_count": 13,
+        "avg_speed": 37,
+        "waiting_time": 27
+      },
+      "Lane_4": {
+        "vehicle_count": 5,
+        "avg_speed": 61,
+        "waiting_time": 21
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:11:49",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 16,
+        "avg_speed": 39,
+        "waiting_time": 71
+      },
+      "Lane_2": {
+        "vehicle_count": 24,
+        "avg_speed": 35,
+        "waiting_time": 34
+      },
+      "Lane_3": {
+        "vehicle_count": 13,
+        "avg_speed": 45,
+        "waiting_time": 43
+      },
+      "Lane_4": {
+        "vehicle_count": 4,
+        "avg_speed": 60,
+        "waiting_time": 41
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:12:27",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 17,
+        "avg_speed": 52,
+        "waiting_time": 23
+      },
+      "Lane_2": {
+        "vehicle_count": 24,
+        "avg_speed": 57,
+        "waiting_time": 54
+      },
+      "Lane_3": {
+        "vehicle_count": 14,
+        "avg_speed": 46,
+        "waiting_time": 70
+      },
+      "Lane_4": {
+        "vehicle_count": 4,
+        "avg_speed": 40,
+        "waiting_time": 62
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  },
+  {
+    "time": "00:13:29",
+    "lanes": {
+      "Lane_1": {
+        "vehicle_count": 17,
+        "avg_speed": 37,
+        "waiting_time": 51
+      },
+      "Lane_2": {
+        "vehicle_count": 23,
+        "avg_speed": 45,
+        "waiting_time": 31
+      },
+      "Lane_3": {
+        "vehicle_count": 12,
+        "avg_speed": 59,
+        "waiting_time": 59
+      },
+      "Lane_4": {
+        "vehicle_count": 4,
+        "avg_speed": 52,
+        "waiting_time": 56
+      }
+    },
+    "decision": {
+      "green_signal": "Lane_2",
+      "priority_order": [
+        "Lane_2",
+        "Lane_1",
+        "Lane_3",
+        "Lane_4"
+      ],
+      "mode": "NORMAL"
+    },
+    "accident": null
+  }
+]
